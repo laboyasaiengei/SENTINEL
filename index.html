@@ -735,12 +735,12 @@ body > header,body > main,body > footer{transition:opacity .55s ease .34s}
 const LIMITS={reads:50000,writes:20000,deletes:20000};
 const BURN_LIMITS={
   "atlas-prod":{
-    minute:{reads:2500,writes:50,deletes:50},
-    hour:{reads:5000,writes:100,deletes:100}
+    minute:{reads:1250,writes:50,deletes:50},
+    hour:{reads:2500,writes:1250,deletes:1250}
   },
   "caesar-prod":{
-    minute:{reads:5000,writes:2000,deletes:2000},
-    hour:{reads:10000,writes:4000,deletes:4000}
+    minute:{reads:2500,writes:100,deletes:100},
+    hour:{reads:5000,writes:2000,deletes:2000}
   }
 };
 const APPS=[
